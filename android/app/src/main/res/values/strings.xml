@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BMI Pro</string>
+    <string name="title_activity_main">BMI Pro</string>
+    <string name="package_name">com.bmipro.calculator</string>
+    <string name="custom_url_scheme">com.bmipro.calculator</string>
+</resources>
